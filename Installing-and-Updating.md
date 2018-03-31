@@ -5,13 +5,17 @@ The installation/update script is very new.  It is strongly recommended that you
 The installation script makes changes to the following files:
 
 `ctrl/sbbs.ini`
+
 `ctrl/services.ini`
+
 `ctrl/modopts.ini`
 
 These files are automatically backed up before changes are made.  You can find the backups at:
 
 `ctrl/sbbs.ini.#`
+
 `ctrl/services.ini.#`
+
 `ctrl/modopts.ini.#`
 
 Where `#` is the number of the backup file, with `0` being the most recent.  Five backups will be retained.  If this script doesn't work the first time, don't run it repeatedly; your original configuration files may get pushed out of the backup window.
