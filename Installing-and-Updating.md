@@ -1,0 +1,51 @@
+# Disclaimer
+
+The installation/update script is very new.  It is strongly recommended that you back up your BBS before proceeding.
+
+The installation script makes changes to the following files:
+
+`ctrl/sbbs.ini`
+`ctrl/services.ini`
+`ctrl/modopts.ini`
+
+These files are automatically backed up before changes are made.  You can find the backups at:
+
+`ctrl/sbbs.ini.#`
+`ctrl/services.ini.#`
+`ctrl/modopts.ini.#`
+
+Where `#` is the number of the backup file, with `0` being the most recent.  Five backups will be retained.  If this script doesn't work the first time, don't run it repeatedly; your original configuration files may get pushed out of the backup window.
+
+I haven't tested this script thoroughly, so it's possible something could go haywire.  It copies and deletes files and entire directories as part of its process.  Use at your own risk.
+
+## Installing
+
+Download a copy of the [installation script](https://raw.githubusercontent.com/echicken/synchronet-web-v4/master/mods/webv4-installer.js), and place it in the `mods` directory of your Synchronet BBS installation.
+
+Execute the installation script via `jsexec`:
+
+_Windows:_
+
+`C:\sbbs\mods> ..\exec\jsexec webv4-installer.js`
+
+_Linux:_
+
+`bbs@bbs:/sbbs/mods$ ../exec/jsexec webv4-installer.js`
+
+Follow the prompts.
+
+At the `Guest user alias` prompt, enter the alias of a generic user account (often _Guest_) that you have configured on your BBS.  All unauthenticated visitors to your site will be logged in as this user, and will have access to everything this account has permission to see.  The guest user is not allowed to post messages.  (Any other access control for this account is dependent on how you have configured your BBS.)
+
+## Updating
+
+Execute the installation script via `jsexec`:
+
+_Windows:_
+
+`C:\sbbs\mods> ..\exec\jsexec webv4-installer.js`
+
+_Linux:_
+
+`bbs@bbs:/sbbs/mods$ ../exec/jsexec webv4-installer.js`
+
+Follow the prompts.  Hit `enter` at any prompt to keep your current setting.
