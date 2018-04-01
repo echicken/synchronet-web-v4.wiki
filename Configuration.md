@@ -16,7 +16,7 @@ The install script adds a `[web]` section to your `ctrl/modopts.ini` file, and p
 	; Limit the length of a telegram (in characters) that a web user can send
 	maximum_telegram_length = 800
 	; Where (absolute or relative to 'exec') the 'lib' and 'root' directories live
-	web_directory = ../web
+	web_directory = ../webv4
 	; Enable ftelnet / display on Home page
 	ftelnet = true
 	; Path to a .ans file to use as the ftelnet splash screen
