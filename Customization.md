@@ -78,3 +78,15 @@ If you want to include an image or link to some other kind of asset in a *Page* 
 ```
 
 You can create subdirectories under `webv4/root/` to organize content as you see fit.
+
+## Appearance & Layout
+
+Page layout is mainly controlled by three files:
+
+* `web/root/index.xjs`
+* `web/root/css/style.css`
+* `web/root/css/custom.css`
+
+By default, that last file (`web/root/css/custom.css`) does not exist.  You can create it and add any CSS rules that you like, overriding any rules set by `web/root/css/style.css` in the process.  Many changes to the appearance (colours, background graphics, etc.) can be made via CSS.
+
+Modification of `web/root/index.xjs` is discouraged, and I'm not interested in supporting your broken hack of this script should you choose to interfere with it.  With that having been said, it's your website and you can do what you like with it.  Just be sure to back up your copy of `index.xjs` prior to running the install/update script, as any changes you've made will be lost.
