@@ -10,3 +10,7 @@ You'll want to migrate any custom content from your old installation location to
 * Any other _custom_ content (images, etc.) can generally be moved to the location under `webv4` corresponding to its previous location under `web`
 
 Once that's done, you may want to back up your old `web` directory and then remove it to avoid confusion.  In any case, remember that your web interface is now stored under the `webv4` directory.
+
+## ftelnet adjustments
+
+You may have two sections in `ctrl/services.ini` called `[Websocket-Telnet]` and `[Websocket-RLogin]`.  Delete these.  They have been replaced by the `[WS]` and `[WSS]` sections, and there may be port conflicts between the new and old entries.
