@@ -38,6 +38,8 @@ At the `Guest user alias` prompt, enter the alias of a generic user account (oft
 
 You may need to restart your BBS in order for changes to take effect, however this may (and should) happen automatically.
 
+Assuming no errors were encountered, your new web interface is now installed inside of your Synchronet directory in the `webv4` subdirectory.
+
 ## Updating
 
 Execute the installation script via `jsexec`:
