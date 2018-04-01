@@ -1,4 +1,4 @@
-## Disclaimer
+## Caution
 
 The installation/update script is very new.  It is strongly recommended that you back up your BBS before proceeding.
 
