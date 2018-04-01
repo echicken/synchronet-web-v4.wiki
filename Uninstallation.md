@@ -7,3 +7,4 @@ You may have renamed the stock `web` directory to `web.old` if performing a manu
 - Edit the `[Web]` section of `ctrl/sbbs.ini`, changing the `RootDirectory` value to `../web/root` and changing the `ErrorDirectory` value to `../web/root/error`
 - Delete the `webv4` subdirectory of your Synchronet installation if you no longer need anything in it
 - Delete `mods/webv4-installer.js`
+- Restart your BBS to ensure that changes made to `ctrl/sbbs.ini` and `ctrl/services.ini` take effect
