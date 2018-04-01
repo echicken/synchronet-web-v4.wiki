@@ -44,6 +44,8 @@ Some advanced settings are available but not included by default.  These are:
 	forum_extended_ascii = false
 	; Only load this many messages from each sub (default: 0 for all)
 	max_messages = 500
+	; Text to use in place of system name at top of page (HTML is okay here)
+	brand = <img src="/images/my-bbs-logo.png">
 ```
 
 Only include these settings if you wish to override the built-in defaults.
