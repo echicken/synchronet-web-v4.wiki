@@ -4,7 +4,7 @@ The [install script](https://github.com/echicken/synchronet-web-v4/wiki/Installi
 
 You'll want to migrate any custom content from your old installation location to the new one, specifically moving:
 
-* `web/root/css/custom.css` to `webv4/root/css/custom.css`
+* `web/root/css/custom.css` (if it exists) to `webv4/root/css/custom.css`
 * Any files and directories in `web/root/pages/` to `webv4/pages/`
 * Any files in `web/root/sidebar/` to `webv4/sidebar/`
 * Any other _custom_ content (images, etc.) can generally be moved to the location under `webv4` corresponding to its previous location under `web`
