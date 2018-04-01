@@ -7,7 +7,9 @@ In order to get ftelnet working, you'll need the following files present on your
 * [exec/load/ftelnethelper.js](http://cvs.synchro.net/cgi-bin/viewcvs.cgi/*checkout*/exec/load/ftelnethelper.js)
 * [exec/websocketservice.js](http://cvs.synchro.net/cgi-bin/viewcvs.cgi/*checkout*/exec/websocketservice.js)
 
-Do not follow the setup instructions at the top of `websocketservice.js`.  They are inaccurate and the install script has already taken care of that part for you.
+If your Synchronet installation is reasonably up to date (as of late March, 2018) then you should already have these files.  If not, they can be retrieved from the above links.
+
+(Do not follow the setup instructions at the top of `websocketservice.js`.  They are inaccurate and the install script has already taken care of that part for you.)
 
 ## Enabling ftelnet
 
