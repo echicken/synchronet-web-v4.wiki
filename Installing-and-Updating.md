@@ -40,6 +40,8 @@ Follow the prompts.  Hit `enter` at any prompt to accept the default setting.
 
 At the `Guest user alias` prompt, enter the alias of a generic user account (often _Guest_) that you have configured on your BBS.  All unauthenticated visitors to your site will be logged in as this user, and will have access to everything this account has permission to see.  The guest user is not allowed to post messages.  (Any other access control for this account is dependent on how you have configured your BBS.)
 
+You may need to restart your BBS in order for changes to take effect, however this may (and should) happen automatically.
+
 ## Updating
 
 Execute the installation script via `jsexec`:
