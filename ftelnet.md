@@ -1,5 +1,14 @@
 [ftelnet](https://www.ftelnet.ca/) is a web-based telnet/rlogin client designed for use with bulletin board systems.
 
+## Requirements
+
+In order to get ftelnet working, you'll need the following files present on your system:
+
+* [exec/load/ftelnethelper.js](http://cvs.synchro.net/cgi-bin/viewcvs.cgi/*checkout*/exec/load/ftelnethelper.js)
+* [exec/websocketservice.js](http://cvs.synchro.net/cgi-bin/viewcvs.cgi/*checkout*/exec/websocketservice.js)
+
+Do not follow the setup instructions at the top of `websocketservice.js`.  They are inaccurate and the install script has already taken care of that part for you.
+
 ## Enabling ftelnet
 
 If you answered *yes* to enabling ftelnet while installing or updating (or if you have `ftelnet` set to `true` in the `[web]` section of `ctrl/modopts.ini`) then an embedded ftelnet client should be included in your Home page (if you're using the default Home page).  This client is loaded remotely from its author's website, so that you're always using the latest version, and you don't have to take additional steps to install it.  (Thanks, Rick!)
