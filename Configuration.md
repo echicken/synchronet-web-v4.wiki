@@ -1,0 +1,53 @@
+The install script adds a `[web]` section to your `ctrl/modopts.ini` file, and prompts you to supply some of the settings that will be stored there.  Some additional settings are available, and can be seen below, with comments explaining their purpose, and with the default values specified:
+
+```ini
+[web]
+	; Unauthenticated visitors will be logged in as the user with this alias
+	; (Only give this user privileges you want unknown web visitors to have)
+	guest = Guest
+	; Login sessions expire after this many seconds of inactivity
+	timeout = 43200
+	; Web-based users disappear from the "Who's online" list after this many seconds
+	inactivity = 900
+	; Allow new users to register via the web interface
+	user_registration = true
+	; Enforce a minimum password length if user_registration is true
+	minimum_password_length = 6
+	; Limit the length of a telegram (in characters) that a web user can send
+	maximum_telegram_length = 800
+	; Where (absolute or relative to 'exec') the 'lib' and 'root' directories live
+	web_directory = ../web
+	; Enable ftelnet / display on Home page
+	ftelnet = true
+	; Path to a .ans file to use as the ftelnet splash screen
+	ftelnet_splash = ../text/synch.ans
+	; Enable or disable keyboard navigation in message threads
+	keyboard_navigation = false
+	; Display upvote/downvote buttons in message threads (3.17)
+	vote_functions = true
+	; Refresh nodelist, vote counts, etc. this often (in milliseconds)
+	refresh_interval = 60000
+	; External Programs (or entire sections) to exclude from the Games page
+	xtrn_blacklist = scfg,oneliner
+	; Disable the sidebar altogether
+	layout_sidebar_off = false
+	; Place the sidebar on the left-hand side of the page
+	layout_sidebar_left = false
+	; Make the page consume the entire width of the browser window
+	layout_full_width = false
+```
+
+Some advanced settings are available but not included by default.  These are:
+
+```ini
+	; Use extended-ASCII characters when displaying forum messages (default: true)
+	forum_extended_ascii = false
+	; Only load this many messages from each sub (default: 0 for all)
+	max_messages = 500
+```
+
+Only include these settings if you wish to override the built-in defaults.
+
+* Setting forum_extended_ascii to false may resolve problems with displaying UTF-8 encoded characters; character codes > 127 will not be assumed to be extended-ASCII references to CP437 characters.
+
+* Tweaking the `max_messages` setting may help if you get _out of memory_ errors or find your site being hit hard by bots / search indexers.
