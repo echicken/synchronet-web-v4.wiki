@@ -24,3 +24,14 @@ As with any other modern browser-based application that needs to connect to an a
 The install script configures two websocket proxy services in your `ctrl/services.ini` file - one for HTTP clients, and one for HTTPS clients - and prompts you to confirm which ports you want these services to listen on.  Be sure to open these ports in your firewall, and forward them to your BBS server.
 
 The most common reason that ftelnet is not working on some sysop's website is a failure to understand this proxying workflow, and for these ports not to be open.
+
+Another common problem would be to have some older version of the websocket proxy service already running.  After the installer has finished, you should have a section like this in your 'ctrl/services.ini' file:
+
+`[WS]`
+`Port=1123`
+`Options=NO_HOST_LOOKUP`
+`Command=websocketservice.js`
+
+You may also have a '[WSS]' section for secure connections.  The port number may vary depending on what you provided when installing.
+
+If you have any other services described in 'ctrl/services.ini' that are using the same port(s) as the [WS] or [WSS] service, comment them out (put a semicolon at the start of the line) and restart your BBS.
