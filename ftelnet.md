@@ -17,15 +17,15 @@ If you answered *yes* to enabling ftelnet while installing or updating (or if yo
 
 If you answered *no* to enabling ftelnet during installation and now want to enable it, you can either run the installer again and answer yes, or you can edit `ctrl/modopts.ini` and set `ftelnet` to `true` in the `[web]` section.
 
-## Websockets
+## WebSocket
 
-As with any other modern browser-based application that needs to connect to an arbitrary (non-HTTP(S)) server, ftelnet must communicate with your telnet/rlogin server via an intermediary service called a **websocket proxy**.  The proxy routes traffic between the in-browser application (ftelnet) and the remote server (your BBS).  In other words, ftelnet does not connect directly to your telnet server; it connects to a proxy server, which in turn connects to your telnet server.
+fTelnet does not connect directly to your BBS' telnet server.  A browser-based javascript application can only communicate with remote hosts via HTTP(S) or [WebSocket](https://en.wikipedia.org/wiki/WebSocket), and fTelnet uses WebSocket.  Your BBS' telnet server does not natively speak WebSocket, so fTelnet cannot communicate with it directly.  Instead, it connects via a **WebSocket proxy server**, which passes traffic and translates between fTelnet and the telnet server.
 
-The install script configures two websocket proxy services in your `ctrl/services.ini` file - one for HTTP clients, and one for HTTPS clients - and prompts you to confirm which ports you want these services to listen on.  Be sure to open these ports in your firewall, and forward them to your BBS server.
+The **WebSocket proxy server** runs on your BBS.  The install script configures two WebSocket proxy services in your `ctrl/services.ini` file - one for HTTP clients, and one for HTTPS clients - and prompts you to confirm which ports you want these services to listen on.  Be sure to open these ports in your firewall, and forward them to your BBS server.
 
 The most common reason that ftelnet is not working on some sysop's website is a failure to understand this proxying workflow, and for these ports not to be open.
 
-Another common problem would be to have some older version of the websocket proxy service already running.  After the installer has finished, you should have a section like this in your 'ctrl/services.ini' file:
+Another common problem would be to have some older version of the WebSocket proxy service already running.  After the installer has finished, you should have a section like this in your 'ctrl/services.ini' file:
 
 ```
 [WS]
