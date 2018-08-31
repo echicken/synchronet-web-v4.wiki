@@ -58,4 +58,4 @@ Follow the prompts.  Hit `enter` at any prompt to keep your current setting.
 
 During first installation, the default Pages and Sidebar Modules are copied from `web/pages/.examples/` and `web/sidebar/.examples/` into `web/pages/` and `web/sidebar/`.  When you update, the files in `web/pages/.examples/` and `web/sidebar/.examples/` are updated, but the files in `web/pages/` and `web/sidebar/` are left untouched.
 
-This is done so that you can modify the files in `web/pages/` and `web/sidebar/` without losing your changes during an update.  If you want to update to the latest default versions of these files, you'll need to manually copy them out of the .examples directory and up one level.
+This is done so that you can modify the files in `web/pages/` and `web/sidebar/` without losing your changes during an update.  If you want to update to the latest default versions of these files, you'll need to manually copy them out of the `.examples` directory and up one level.
