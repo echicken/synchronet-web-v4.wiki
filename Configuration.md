@@ -35,6 +35,10 @@ The install script adds a `[web]` section to your `ctrl/modopts.ini` file, and p
 	layout_sidebar_left = false
 	; Make the page consume the entire width of the browser window
 	layout_full_width = false
+	; Only show active nodes in the sidebar, hide Who's Online if nobody is
+	active_node_list = true
+	; Don't show lame stats in the sidebar (no calls today, etc.)
+	hide_empty_stats = true
 ```
 
 Some advanced settings are available but not included by default.  These are:
