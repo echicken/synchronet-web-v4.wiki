@@ -32,7 +32,7 @@ Your change should *not* introduce new setup steps, tooling, etc. that complicat
 
 ## Fork
 
-Changes to the fundamental design, layout, and concepts of this project will likely be rejected.  You may be keen on single-page applications, or some other front-end framework, etc., but I only have so much time to take on new things and review your changes.
+Changes to the fundamental design, layout, and concepts of this project will likely be rejected.  You may be keen on single-page applications, or some other front-end framework, etc., but I only have so much time to take on new things and review your changes.  I am not a big front-end web developer, and have limited interest in adopting your favourite flavour-of-the-month JS framework, tooling, deployment/release strategy, no matter how amazing you assure me it is.
 
 You are more than welcome to fork this project and cannibalize whatever parts of it are useful to you in pursuit of your own vision of what this sort of application should look like.
 
