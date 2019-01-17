@@ -39,6 +39,11 @@ The install script adds a `[web]` section to your `ctrl/modopts.ini` file, and p
 	active_node_list = true
 	; Don't show lame stats in the sidebar (no calls today, etc.)
 	hide_empty_stats = true
+	; Include "Other Systems" in the Who's Online list
+	; Uses http://wiki.synchro.net/module:sbbsimsg (also enables inter-BBS messaging)
+	nodelist_ibbs = true
+	; The localization settings to use (web/lib/locale/*.[ini,js])
+	locale = en_us
 ```
 
 Some advanced settings are available but not included by default.  These are:
@@ -50,6 +55,10 @@ Some advanced settings are available but not included by default.  These are:
 	max_messages = 500
 	; Text to use in place of system name at top of page (HTML is okay here)
 	brand = <img src="/images/my-bbs-logo.png">
+	; Override WS and WSS (websocket, websocket-secure) service ports
+	; (Will be looked up from services.ini otherwise, via exec/load/ftelnethelper.js)
+	wsp = 1123
+	wssp = 11235
 ```
 
 Only include these settings if you wish to override the built-in defaults.
