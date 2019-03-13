@@ -15,9 +15,9 @@ Sidebar modules are the widgets displayed in the narrow column running down the 
 
 ## Pages
 
-Like sidebar modules, pages can be HTML, [XJS](http://wiki.synchro.net/server:web#xjs_files), SSJS, or TXT files.
+Several default Pages (Home, Forum, User List, etc.) are included with this web interface, but you can also create your own.  Like sidebar modules, Pages can be HTML, [XJS](http://wiki.synchro.net/server:web#xjs_files), SSJS, or TXT files.  A special file type, `.link` can be used to add a menu entry that links to an external site.
 
-- Pages are loaded in alphanumeric order from the `webv4/pages/` directory.  See the included files for examples and for a file-naming convention that enforces order of appearance.
+- Pages are loaded into the menu bar from the `webv4/pages/` directory, in alphanumeric order.  See the included files for examples and for a file-naming convention that enforces order of appearance.
 - As with sidebar modules, HTML, [XJS](http://wiki.synchro.net/server:web#xjs_files), and SSJS pages should not be complete HTML documents.  They should contain (or generate) snippets of text or HTML suitable for inclusion in the overall page.
 - Your `webv4/pages/` directory can contain a [webctrl.ini](http://wiki.synchro.net/server:web#webctrlini_per-directory_configuration_file) file.
 	- You can use this file to restrict access to certain pages so that guests or unprivileged users can't see them
