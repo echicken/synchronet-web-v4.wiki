@@ -66,6 +66,22 @@ You can add drop-down menus to the navigation bar by adding subdirectories to th
 - Subdirectories with names beginning with *.* will be ignored.
 - Each subdirectory can contain a [webctrl.ini](http://wiki.synchro.net/server:web#webctrlini_per-directory_configuration_file) file for access control.
 
+### External Links
+
+Your navigation bar and submenus can include links to external sites, or internal pages that are not part of this web interface.  To add a link to an external site, create a `.link` file in your `web/pages/` directory or a subdirectory thereof.  The format of a `.link` file is `url,title` on a single line, for example creating this file:
+
+```
+web/pages/999-synchronet.link
+```
+
+with these contents:
+
+```
+http://synchro.net/,Synchronet BBS
+```
+
+would add a `Synchronet BBS` link to your menu bar, pointing to `http://synchro.net/`.
+
 ## Including images/other content in Pages and Sidebar Modules
 
 If you want to include an image or link to some other kind of asset in a *Page* or *Sidebar Module*, place the file to be included somewhere under your `webv4/root/` directory (eg. in `web/root/images/`) and then reference it accordingly:
