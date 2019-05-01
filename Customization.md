@@ -1,8 +1,15 @@
 ## CSS
 
-This web interface uses [Bootstrap 3.3.5](http://getbootstrap.com/).  It should be possible to use any compatible stylesheet.
+[Cascading Style Sheets](https://www.w3schools.com/css/default.asp) can customize the look and layout of your site.  In particular, `webv4/root/css/custom.css` can hold locally-defined rules.  If it exists, this file is loaded into the page *after* the stock style sheets, and can override previously declared rules or add new ones.  You can use this file to alter the background colour of your site, include a background image, change the appearance of links, etc.
 
-- You can place your own CSS overrides in `webv4/root/css/custom.css`.  Create this file and use it if you want to use fonts, colours, etc. other than the defaults.  It is not recommended that you modify any of the existing stylesheets.
+This web interface uses [Bootstrap 3.3.5](http://getbootstrap.com/).  It should be possible to use any compatible style sheet.  Some work probably needs to be done to make these easier to swap out.
+
+It is generally unnecessary to modify any .xjs, .ssjs, .html, or .css file included with this web interface.  These files may be updated from time to time, and it could become difficult for you to merge your local changes in with the newer version(s), or you may lose your changes.  When possible, try to accomplish your customizations via `custom.css` instead.  In particular:
+
+- Editing the default stylesheets in `webv4/root/css/` is not recommended
+- Editing the layout script, `webv4/root/index.xjs`, is not recommended
+
+Note that `webv4/root/css/custom.css` does not exist by default.  If you want to use it, you must create it.
 
 ## Sidebar Modules
 
@@ -94,15 +101,3 @@ If you want to include an image or link to some other kind of asset in a *Page* 
 ```
 
 You can create subdirectories under `webv4/root/` to organize content as you see fit.
-
-## Appearance & Layout
-
-Page layout is mainly controlled by three files:
-
-* `web/root/index.xjs`
-* `web/root/css/style.css`
-* `web/root/css/custom.css`
-
-By default, that last file (`web/root/css/custom.css`) does not exist.  You can create it and add any CSS rules that you like, overriding any rules set by `web/root/css/style.css` in the process.  Many changes to the appearance (colours, background graphics, etc.) can be made via CSS.
-
-Modification of `web/root/index.xjs` is discouraged, and I'm not interested in supporting your broken hack of this script should you choose to interfere with it.  With that having been said, it's your website and you can do what you like with it.  Just be sure to back up your copy of `index.xjs` prior to running the install/update script, as any changes you've made will be lost.
