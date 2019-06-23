@@ -21,6 +21,12 @@ The install script adds a `[web]` section to your `ctrl/modopts.ini` file, and p
 	ftelnet = true
 	; Path to a .ans file to use as the ftelnet splash screen
 	ftelnet_splash = ../text/synch.ans
+	; Display the fTelnet menu bar / buttons?
+	ftelnet_menubar = false
+	; Use an fTelnet variant with RIP support?
+	ftelnet_rip = false
+	; Use an fTelnet variant with YModem G file transfer support?
+	ftelnet_xfer = false
 	; Enable or disable keyboard navigation in message threads
 	keyboard_navigation = false
 	; Display upvote/downvote buttons in message threads (3.17)
