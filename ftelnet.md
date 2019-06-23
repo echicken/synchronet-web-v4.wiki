@@ -37,3 +37,18 @@ Command=websocketservice.js
 You may also have a '[WSS]' section for secure connections.  The port number may vary depending on what you provided when installing.
 
 If you have any other services described in 'ctrl/services.ini' that are using the same port(s) as the [WS] or [WSS] service, comment them out (put a semicolon at the start of the line) and restart your BBS.
+
+## Additional Customization
+
+Four keys are available in the '[web]' section of 'ctrl/modopts.ini' to further customize your fTelnet setup:
+
+```
+; The path to a .ans file to display in the fTelnet window prior to connecting
+ftelnet_splash = /path/to/some.ans
+; Display the fTelnet menu bar / buttons?
+ftelnet_menubar = false
+; Use an fTelnet variant with RIP support?
+ftelnet_rip = false
+; Use an fTelnet variant with YModem G file transfer support?
+ftelnet_xfer = false
+```
