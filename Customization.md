@@ -11,6 +11,18 @@ It is generally unnecessary to modify any .xjs, .ssjs, .html, or .css file inclu
 
 Note that `webv4/root/css/custom.css` does not exist by default.  If you want to use it, you must create it.
 
+## Header and Footer
+
+The *header* and *footer* "components" can be used to insert custom content into every (managed) page on your site.  If present, these components are loaded by the main layout script every time a page is viewed.  You can use these components to execute server-side javascript, client-side javascript (in a `<script/>` block), or insert some HTML into the page (such as an `<img>` tag for loading a banner graphic).
+
+If you want to run some server-side JS within these components, you should be familiar with [XJS files](http://wiki.synchro.net/server:web#xjs_files).
+
+### Header
+You can add a custom "header" to your page by creating or altering `webv4/components/header.xjs`.  Output from this script will appear between the navigation bar (at the top of the page) and the rest of the page content.
+
+### Footer
+You can add a custom footer to your page by creating or altering `webv4/components/footer.xjs`.  Output from this script will appear inside the `<footer/>` block at the bottom of each page (where the copyright statement is by default).
+
 ## Sidebar Modules
 
 Sidebar modules are the widgets displayed in the narrow column running down the right (or left) side of the page.  A sidebar module can be an SSJS, [XJS](http://wiki.synchro.net/server:web#xjs_files), HTML, or TXT file.
