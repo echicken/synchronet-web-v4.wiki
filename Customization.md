@@ -1,27 +1,47 @@
 ## CSS
 
-[Cascading Style Sheets](https://www.w3schools.com/css/default.asp) can customize the look and layout of your site.  In particular, `webv4/root/css/custom.css` can hold locally-defined rules.  If it exists, this file is loaded into the page *after* the stock style sheets, and can override previously declared rules or add new ones.  You can use this file to alter the background colour of your site, include a background image, change the appearance of links, etc.
+[Cascading Style Sheets](https://www.w3schools.com/css/default.asp) can customize the look and layout of your site.  In particular, `webv4/root/css/custom.css` can hold locally-defined rules.  If it exists, this file is loaded into the page *after* the stock style sheets, and can override previously declared rules or add new ones.  You can use this file to alter the background colour of your site, include a background image, change the appearance of links, change the layout, etc.
 
-This web interface uses [Bootstrap 3.3.5](http://getbootstrap.com/).  It should be possible to use any compatible style sheet.  Some work probably needs to be done to make these easier to swap out.
-
-It is generally unnecessary to modify any .xjs, .ssjs, .html, or .css file included with this web interface.  These files may be updated from time to time, and it could become difficult for you to merge your local changes in with the newer version(s), or you may lose your changes.  When possible, try to accomplish your customizations via `custom.css` instead.  In particular:
-
-- Editing the default stylesheets in `webv4/root/css/` is not recommended
-- Editing the layout script, `webv4/root/index.xjs`, is not recommended
+You should *not* modify `webv4/root/css/style.css`, `webv4/root/css/navbar-fixed-top.css`, or `webv4/root/css/offcanvas.css` unless you have a good reason for doing so.  Put your changes in `webv4/root/css/custom.css` instead.
 
 Note that `webv4/root/css/custom.css` does not exist by default.  If you want to use it, you must create it.
 
-## Header and Footer
+This web interface uses [Bootstrap 3.3.5](http://getbootstrap.com/).  It should be possible to use any compatible style sheet.  Some work probably needs to be done to make these easier to swap out.
 
+## XJS and SSJS
+
+This web UI makes extensive use of [XJS files](http://wiki.synchro.net/server:web#xjs_files) and, to a lesser extent, SSJS files.
+
+XJS files are HTML documents with snippets of Server-Side JavaScript embedded within them, inside `<?xjs ?>` tags; apart from the `<?xjs ?>` blocks, they are the same as any basic HTML document.
+
+SSJS files are Server-Side JavaScript modules.  They must contain only valid javascript, which will be executed on the server.  They can send strings to the client using the `write()` or `writeln()` methods.  If they don't send anything, the client will receive an empty page.
+
+If you're sending a lot of output to the client with only a few dynamic components, it's best to use XJS.  If you're mostly performing scripted tasks and sending little static output to the client, SSJS may be more appropriate.
+
+See the [Synchronet Wiki](http://wiki.synchro.net/server:web#javascript_objects) for information about special values and methods available to scripts running on the web server.  (Note: The web server generally handles creating and sending HTTP headers.  Use the `http_reply` object sparingly and with caution.)
+
+You may notice several `.xjs.ssjs` files in various locations.  These are compiled XJS files, and they are generated as needed when somebody requests an XJS file from the server.  You can ignore these files, and you should not waste time editing them as they are frequently overwritten.
+
+Modifying the main layout script, `webv4/root/index.xjs` is strongly discouraged.  In general modifying any of the *included* files within the `webv4/root/` directory structure is not recommended.  You can of course add as many files and subdirectories within that structure as you want.
+
+## Components
+
+### Header and Footer
 The *header* and *footer* "components" can be used to insert custom content into every (managed) page on your site.  If present, these components are loaded by the main layout script every time a page is viewed.  You can use these components to execute server-side javascript, client-side javascript (in a `<script/>` block), or insert some HTML into the page (such as an `<img>` tag for loading a banner graphic).
 
 If you want to run some server-side JS within these components, you should be familiar with [XJS files](http://wiki.synchro.net/server:web#xjs_files).
 
-### Header
+#### Header
 You can add a custom "header" to your page by creating or altering `webv4/components/header.xjs`.  Output from this script will appear between the navigation bar (at the top of the page) and the rest of the page content.
 
-### Footer
+#### Footer
 You can add a custom footer to your page by creating or altering `webv4/components/footer.xjs`.  Output from this script will appear inside the `<footer/>` block at the bottom of each page (where the copyright statement is by default).
+
+### Modal
+`webv4/components/modal.xjs` contains the pop-up dialog which is raised when a notification (telegrams, etc.) arrives for a logged-in user.  You *can* edit this file if you want to, but you probably shouldn't.  In particular, you should *not* alter the `id` attribute of any HTML element in this file.
+
+### Navbar
+`webv4/components/navbar.xjs` contains the navigation bar, being the menu strip that appears at the top of every page.  You probably *shouldn't* alter this file, but you can if you want to.
 
 ## Sidebar Modules
 
