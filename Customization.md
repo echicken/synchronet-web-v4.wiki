@@ -48,16 +48,16 @@ You can add a custom footer to your page by creating or altering `webv4/componen
 Sidebar modules are the widgets displayed in the narrow column running down the right (or left) side of the page.  A sidebar module can be an SSJS, [XJS](http://wiki.synchro.net/server:web#xjs_files), HTML, or TXT file.
 
 - Sidebar modules are loaded in alphanumeric order from the `webv4/sidebar/` directory; see the included files for examples and for a file-naming convention that enforces order of appearance
-- HTML, [XJS](http://wiki.synchro.net/server:web#xjs_files), and SSJS sidebar modules should not be complete HTML documents.  They should not have \<html\>, \<head\>, or \<body\> tags.  Instead, they should contain (or produce) an HTML snippet suitable for inclusion in the overall page.
-- TXT sidebar modules are displayed inside of \<pre\> tags to preserve fixed-width formatting.
-- Support for additional file formats can be added if necessary, but by using HTML and Javascript you should be able to display whatever you like.  (If you want to put an image in the sidebar, a simple HTML file containing an \<img\> tag will do the job, for example.)
+- HTML, [XJS](http://wiki.synchro.net/server:web#xjs_files), and SSJS sidebar modules should *not* be (or produce) complete HTML documents.  They should *not* contain `<html>`, `<head>`, or `<body>` tags.  Instead, they should contain (or produce) an HTML snippet suitable for inclusion in the overall page.
+- TXT sidebar modules are displayed inside of `<pre>` tags to preserve fixed-width formatting.
+- Support for additional file formats can be added if necessary, but by using HTML and Javascript you should be able to display whatever you like.  (If you want to put an image in the sidebar, a simple HTML file containing an `<img>` tag will do the job, for example.)
 
 ## Pages
 
 Several default Pages (Home, Forum, User List, etc.) are included with this web interface, but you can also create your own.  Like sidebar modules, Pages can be HTML, [XJS](http://wiki.synchro.net/server:web#xjs_files), SSJS, or TXT files.  A special file type, `.link` can be used to add a menu entry that links to an external site.
 
 - Pages are loaded into the menu bar from the `webv4/pages/` directory, in alphanumeric order.  See the included files for examples and for a file-naming convention that enforces order of appearance.
-- As with sidebar modules, HTML, [XJS](http://wiki.synchro.net/server:web#xjs_files), and SSJS pages should not be complete HTML documents.  They should contain (or generate) snippets of text or HTML suitable for inclusion in the overall page.
+- As with sidebar modules, HTML, [XJS](http://wiki.synchro.net/server:web#xjs_files), and SSJS pages should *not* be complete HTML documents.  They should contain (or generate) snippets of text or HTML suitable for inclusion in the overall page.
 - Your `webv4/pages/` directory can contain a [webctrl.ini](http://wiki.synchro.net/server:web#webctrlini_per-directory_configuration_file) file.
 	- You can use this file to restrict access to certain pages so that guests or unprivileged users can't see them
 - In an HTML, [XJS](http://wiki.synchro.net/server:web#xjs_files), or SSJS file, the first line *containing a comment* is treated as the *control line* for the page.
