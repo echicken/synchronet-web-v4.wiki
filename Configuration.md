@@ -9,8 +9,8 @@ The install script adds a `[web]` section to your `ctrl/modopts.ini` file, and p
 	timeout = 43200
 	; Web-based users disappear from the "Who's online" list after this many seconds
 	inactivity = 900
-	; Allow new users to register via the web interface
-	user_registration = true
+	; Allow new users to register via the web interface (default: no)
+	user_registration = false
 	; Enforce a minimum password length if user_registration is true
 	minimum_password_length = 6
 	; Limit the length of a telegram (in characters) that a web user can send
