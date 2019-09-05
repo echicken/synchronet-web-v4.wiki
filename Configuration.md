@@ -52,7 +52,7 @@ The install script adds a `[web]` section to your `ctrl/modopts.ini` file, and p
 	locale = en_us
 ```
 
-Some optional settings for new user accounts are available.  If these are absent from modopts.ini, the system defaults will be applied:
+Some optional settings for new user accounts are available.  If these are absent from modopts.ini, the system defaults will be applied.  Note that *you should customize these values* as you probably don't want to give all new users every flag, exemption, and restriction, or set their security level to zero:
 
 ```ini
 ; Users who register via the web are given this security level:
