@@ -1,6 +1,6 @@
 ## Caution
 
-The installation/update script is very new.  It is strongly recommended that you back up your BBS before proceeding.
+It is strongly recommended that you back up your BBS before proceeding.
 
 The installation script makes changes to the following files:
 
@@ -16,7 +16,7 @@ These files are automatically backed up before changes are made.  You can find t
 
 Where `#` is the number of the backup file, with `0` being the most recent.  Five backups will be retained.  If this script doesn't work the first time, don't run it repeatedly; your original configuration files may get pushed out of the backup window.
 
-I haven't tested this script thoroughly, so it's possible something could go haywire.  It copies and deletes files and entire directories as part of its process.  Use at your own risk.
+This script copies and deletes files and entire directories as part of its process.  Use at your own risk.
 
 ## Installing
 
@@ -39,6 +39,10 @@ At the `Guest user alias` prompt, enter the alias of a generic user account (oft
 You may need to restart your BBS in order for changes to take effect, however this may (and should) happen automatically.
 
 Assuming no errors were encountered, your new web interface is now installed inside of your Synchronet directory in the `webv4` subdirectory.
+
+### Pre-Download the installation archive (optional)
+
+The install script occasionally fails to download the [installation archive](https://codeload.github.com/echicken/synchronet-web-v4/zip/master).  You can work around this by [grabbing a copy of the archive](https://codeload.github.com/echicken/synchronet-web-v4/zip/master) and moving it to `temp/webv4.zip`.  If the installer detects this file at startup, it will ask if you want to overwrite it (by downloading a new copy); answer _No_ to use the existing copy. 
 
 ## Updating
 
