@@ -1,3 +1,7 @@
+I have been maintaining this project for several years and intend to continue supporting and improving it.  Please don't assume that a lack of recent activity in this repository means that the project is dead.  If you run into a problem, *please reach out* and let me know.
+
+Synchronet's Rob Swindell has a few things to say about [how to ask questions](http://wiki.synchro.net/howto:support#how_to_ask_questions), and it's worth a read.  I'm not holding you to any strict rules or code of conduct here; just be reasonable and help me help you.
+
 ## Via GitHub
 
 - Please browse the existing [issues](https://github.com/echicken/synchronet-web-v4/issues) for this project, including those marked as closed.  You may find that your question has already been asked (and hopefully answered).
