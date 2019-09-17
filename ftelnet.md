@@ -1,4 +1,4 @@
-[ftelnet](https://www.ftelnet.ca/) is a web-based telnet/rlogin client designed for use with bulletin board systems.
+[ftelnet](https://www.ftelnet.ca/) is a web-based telnet/rlogin client designed for use with bulletin board systems.  Many sysops like to include ftelnet on their system's home page, as it provides a taste of the classic BBS experience to casual visitors from the web.
 
 ## Requirements
 
