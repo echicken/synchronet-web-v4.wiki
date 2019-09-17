@@ -13,15 +13,15 @@ If your Synchronet installation is reasonably up to date (as of late March, 2018
 
 ## Enabling ftelnet
 
-If you answered *yes* to enabling ftelnet while installing or updating (or if you have `ftelnet` set to `true` in the `[web]` section of `ctrl/modopts.ini`) then an embedded ftelnet client should be included in your Home page (if you're using the default Home page).  This client is loaded remotely from its author's website, so that you're always using the latest version, and you don't have to take additional steps to install it.  (Thanks, Rick!)
+If you answered *yes* to enable ftelnet while installing (or if you have `ftelnet` set to `true` in the `[web]` section of `ctrl/modopts.ini`), an embedded ftelnet client should be included in your Home page.  This client is loaded remotely from its author's website, so that you're always using the latest version, and you don't have to take additional steps to install it.  (Thanks, Rick!)
 
-If you answered *no* to enabling ftelnet during installation and now want to enable it, you can either run the installer again and answer yes, or you can edit `ctrl/modopts.ini` and set `ftelnet` to `true` in the `[web]` section.
+If you answered *no* to enabling ftelnet during installation and now want to enable it, you can run the installer again and answer *yes*, or you can edit `ctrl/modopts.ini` and set `ftelnet` to `true` in the `[web]` section.
 
 ## WebSocket
 
-fTelnet does not connect directly to your BBS' telnet server.  A browser-based javascript application can only communicate with remote hosts via HTTP(S) or [WebSocket](https://en.wikipedia.org/wiki/WebSocket), and fTelnet uses WebSocket.  Your BBS' telnet server does not natively speak WebSocket, so fTelnet cannot communicate with it directly.  Instead, it connects via a **WebSocket proxy server**, which passes traffic and translates between fTelnet and the telnet server.
+A browser-based javascript application can only communicate with remote hosts via HTTP(S) or [WebSocket](https://en.wikipedia.org/wiki/WebSocket), and fTelnet uses WebSocket.  Your BBS' telnet server does not natively speak WebSocket, so fTelnet cannot communicate with it directly.  Instead, fTelnet connects via a **WebSocket proxy server**, which mediates between fTelnet and the telnet server.
 
-The **WebSocket proxy server** runs on your BBS.  The install script configures two WebSocket proxy services in your `ctrl/services.ini` file - one for HTTP clients, and one for HTTPS clients - and prompts you to confirm which ports you want these services to listen on.  Be sure to open these ports in your firewall, and forward them to your BBS server.
+The **WebSocket proxy server** runs on your server.  The install script configures two WebSocket proxy services in your `ctrl/services.ini` file - one for HTTP clients, and one for HTTPS clients - and prompts you to confirm which ports you want these services to listen on.  Be sure to open these ports in your firewall, and forward them to your BBS server.
 
 The most common reason that ftelnet is not working on some sysop's website is a failure to understand this proxying workflow, and for these ports not to be open.
 
