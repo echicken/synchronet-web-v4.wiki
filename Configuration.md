@@ -1,4 +1,4 @@
-The install script adds a `[web]` section to your `ctrl/modopts.ini` file, and prompts you to supply some of the settings that will be stored there.  Some additional settings are available, and can be seen below, with comments explaining their purpose, and with the default values specified:
+The installation script adds a `[web]` section to your `ctrl/modopts.ini` file, and prompts you to supply some settings that will be stored there.  The full list of settings is shown below, with comments explaining their purpose, and with default values specified:
 
 ```ini
 [web]
@@ -12,6 +12,7 @@ The install script adds a `[web]` section to your `ctrl/modopts.ini` file, and p
 	; Allow new users to register via the web interface (default: no)
 	user_registration = false
 	; Enforce a minimum password length if user_registration is true
+	; (This should probably '8', which is also Synchronet's unfortunate maximum.)
 	minimum_password_length = 6
 	; Limit the length of a telegram (in characters) that a web user can send
 	maximum_telegram_length = 800
@@ -52,7 +53,7 @@ The install script adds a `[web]` section to your `ctrl/modopts.ini` file, and p
 	locale = en_us
 ```
 
-Some optional settings for new user accounts are available.  If these are absent from modopts.ini, the system defaults will be applied.  Note that *you should customize these values* as you probably don't want to give all new users every flag, exemption, and restriction, or set their security level to zero:
+Optional new user account settings are available.  If these are absent from `ctrl/modopts.ini`, the system defaults will be applied.  Note that **you should either customize these values or omit these settings altogether**, as you probably don't want to give all new users every flag, exemption, and restriction, or set their security level to zero:
 
 ```ini
 ; Users who register via the web are given this security level:
@@ -66,7 +67,7 @@ newuser_exemptions = ABCDEFGHIJKLMNOPQRSTUVWXYZ
 newuser_restrictions = ABCDEFGHIJKLMNOPQRSTUVWXYZ
 ```
 
-Some advanced settings are available but not included by default.  These are:
+Advanced settings are available but not included by default.  These are:
 
 ```ini
 	; Use extended-ASCII characters when displaying forum messages (default: true)
