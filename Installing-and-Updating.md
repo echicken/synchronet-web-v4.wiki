@@ -14,9 +14,11 @@ These files are automatically backed up before changes are made.  You can find t
 * `ctrl/services.ini.#`
 * `ctrl/modopts.ini.#`
 
-Where `#` is the number of the backup file, with `0` being the most recent.  Five backups will be retained.  If this script doesn't work the first time, don't run it repeatedly; your original configuration files may get pushed out of the backup window.
+Where `#` is the number of the backup file, with `0` being the most recent.  Five backups will be retained.
 
-This script copies and deletes files and entire directories as part of its process.  Use at your own risk.
+If this script doesn't work the first time, don't run it repeatedly; your original configuration files may get pushed out of the backup window.
+
+This script copies and deletes files and entire directories as part of its process.  Though I've tried to be careful about that, it's an inherently scary prospect.  Use at your own risk.  Did I mention making a backup first?
 
 ## Installing
 
