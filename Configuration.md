@@ -56,15 +56,15 @@ The installation script adds a `[web]` section to your `ctrl/modopts.ini` file, 
 Optional new user account settings are available.  If these are absent from `ctrl/modopts.ini`, the system defaults will be applied.  Note that **you should either customize these values or omit these settings altogether**, as you probably don't want to give all new users every flag, exemption, and restriction, or set their security level to zero:
 
 ```ini
-; Users who register via the web are given this security level:
-newuser_level = 0
-; Users who register via the web are given these flags / exemptions / restrictions:
-newuser_flags1 = ABCDEFGHIJKLMNOPQRSTUVWXYZ
-newuser_flags2 = ABCDEFGHIJKLMNOPQRSTUVWXYZ
-newuser_flags3 = ABCDEFGHIJKLMNOPQRSTUVWXYZ
-newuser_flags4 = ABCDEFGHIJKLMNOPQRSTUVWXYZ
-newuser_exemptions = ABCDEFGHIJKLMNOPQRSTUVWXYZ
-newuser_restrictions = ABCDEFGHIJKLMNOPQRSTUVWXYZ
+	; Users who register via the web are given this security level:
+	newuser_level = 0
+	; Users who register via the web are given these flags / exemptions / restrictions:
+	newuser_flags1 = ABCDEFGHIJKLMNOPQRSTUVWXYZ
+	newuser_flags2 = ABCDEFGHIJKLMNOPQRSTUVWXYZ
+	newuser_flags3 = ABCDEFGHIJKLMNOPQRSTUVWXYZ
+	newuser_flags4 = ABCDEFGHIJKLMNOPQRSTUVWXYZ
+	newuser_exemptions = ABCDEFGHIJKLMNOPQRSTUVWXYZ
+	newuser_restrictions = ABCDEFGHIJKLMNOPQRSTUVWXYZ
 ```
 
 Advanced settings are available but not included by default.  These are:
