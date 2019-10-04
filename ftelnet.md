@@ -38,6 +38,17 @@ You may also have a `[WSS]` section for secure connections.  The port number may
 
 If you have any other services described in `ctrl/services.ini` that are using the same port(s) as the `[WS]` or `[WSS]` service, comment them out (put a semicolon at the start of the line) and restart your BBS.
 
+### Specifying target host and port
+
+websocketservice.js attempts to determine how it should connect to your Telnet and RLogin servers by reading values from `ctrl/sbbs.ini`.  Sometimes this doesn't work, or you may wish to override that behaviour.  You can do this by specifying a hostname and port on the websocketservice.js command line, like so:
+
+```
+[WS]
+Port=1123
+Options=NO_HOST_LOOKUP
+Command=websocketservice.js some.other.bbs 2323
+```
+
 ## Additional Customization
 
 Four keys are available in the `[web]` section of `ctrl/modopts.ini` to further customize your fTelnet setup:
